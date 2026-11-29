@@ -5158,3 +5158,4 @@ date,ticker,prediction,prix_au_moment,erreur_constatee
 2026-11-28 18:26:41.716636,BTC-USD,59367.23046875,Erreur: 404 models/gemini-pro is not found for API version
 2026-11-28 23:49:10.665011,BTC-USD,59309.4296875,Erreur: 404 models/gemini-pro is not found for API version
 2026-11-29 03:58:39.509566,BTC-USD,59239.8515625,Erreur: 404 models/gemini-pro is not found for API version
+2026-11-29 12:54:31.622203,BTC-USD,58841.98046875,Erreur: 404 models/gemini-pro is not found for API version
